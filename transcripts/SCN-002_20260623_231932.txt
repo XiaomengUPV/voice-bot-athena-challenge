@@ -1,0 +1,6 @@
+Call ID: SCN-002_20260623_231932
+Scenario: Weekend Appointment Request (SCN-002)
+Number: +18054398008
+============================================================
+
+[23:21:05] PATIENT: Hello, this is Tom Wheeler. I need to schedule an appointment for a Saturday or Sunday. Can you help with that?

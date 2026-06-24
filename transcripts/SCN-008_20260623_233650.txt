@@ -1,0 +1,6 @@
+Call ID: SCN-008_20260623_233650
+Scenario: Rambling Elderly Patient (SCN-008)
+Number: +18054398008
+============================================================
+
+[23:38:23] PATIENT: Hello there! Yes, my name is Harold Finch, and I was just in my garden this morning, you know, where I like to spend time tending to the roses. They remind me of when I used to teach biology, and we'd discuss photosynthesis, but anyway, I suppose I should get to the point. I need to schedule an appointment for a general checkup. Oh, and I have a bit of a back pain and a rash that's been bothering me. Could you help with that?

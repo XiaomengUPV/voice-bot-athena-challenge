@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-010_20260623_234315",
+  "scenario_id": "SCN-010",
+  "scenario_name": "Appointment Cancellation",
+  "timestamp": "2026-06-23T23:45:30.618513",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, this is Susan Blake. I need to cancel an appointment I made last week, but I'm not sure about the exact date or time. Can you help me with that, please?",
+      "timestamp": "23:44:46"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-012_20260623_234854",
+  "scenario_id": "SCN-012",
+  "scenario_name": "Confused Patient / Wrong Practice",
+  "timestamp": "2026-06-23T23:51:05.799156",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello, this is Gary Thompson. I'm trying to reach Dr. Meyer's office about my upcoming cardiology appointment. Is this the right number?",
+      "timestamp": "23:50:26"
+    }
+  ]
+}

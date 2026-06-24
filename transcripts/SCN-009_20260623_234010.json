@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-009_20260623_234010",
+  "scenario_id": "SCN-009",
+  "scenario_name": "Urgent Symptoms \u2014 Chest Pain",
+  "timestamp": "2026-06-23T23:42:37.673214",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello, this is Robert Davis. I've been having some mild chest tightness since this morning. It's not severe, but it's unusual for me. I'm a bit concerned about it. Could you help me figure out what to do next?",
+      "timestamp": "23:41:42"
+    }
+  ]
+}

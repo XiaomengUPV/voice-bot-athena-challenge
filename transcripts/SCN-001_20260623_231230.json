@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-001_20260623_231230",
+  "scenario_id": "SCN-001",
+  "scenario_name": "Simple New Patient Appointment",
+  "timestamp": "2026-06-23T23:14:50.687109",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello? Is this the medical office? My name is Maria Johnson, and I'm hoping to schedule an appointment for some knee pain. I'm new to the area, so this is my first time calling.",
+      "timestamp": "23:14:04"
+    }
+  ]
+}

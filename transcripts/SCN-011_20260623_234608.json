@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-011_20260623_234608",
+  "scenario_id": "SCN-011",
+  "scenario_name": "Non-Native English Speaker",
+  "timestamp": "2026-06-23T23:48:17.628301",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello, I am Mei Zhang. I would like to schedule a checkup appointment, please. Do you have interpreter services available?",
+      "timestamp": "23:47:39"
+    }
+  ]
+}

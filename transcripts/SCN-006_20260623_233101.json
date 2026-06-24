@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-006_20260623_233101",
+  "scenario_id": "SCN-006",
+  "scenario_name": "Mental Health Appointment Request",
+  "timestamp": "2026-06-23T23:33:14.712931",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Uh, hi... I was wondering if I could get some help with, um, anxiety and sleeping issues. Is there someone I could talk to or maybe get an appointment with?",
+      "timestamp": "23:32:33"
+    }
+  ]
+}

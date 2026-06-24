@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "id": "BUG-001",
+    "call_id": "SCN-001_20260623_231639",
+    "scenario_id": "SCN-001",
+    "transcript": "transcripts\\SCN-001_20260623_231639.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-002",
+    "call_id": "SCN-002_20260623_231932",
+    "scenario_id": "SCN-002",
+    "transcript": "transcripts\\SCN-002_20260623_231932.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-003",
+    "call_id": "SCN-003_20260623_232220",
+    "scenario_id": "SCN-003",
+    "transcript": "transcripts\\SCN-003_20260623_232220.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-004",
+    "call_id": "SCN-004_20260623_232512",
+    "scenario_id": "SCN-004",
+    "transcript": "transcripts\\SCN-004_20260623_232512.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-005",
+    "call_id": "SCN-005_20260623_232808",
+    "scenario_id": "SCN-005",
+    "transcript": "transcripts\\SCN-005_20260623_232808.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-006",
+    "call_id": "SCN-006_20260623_233101",
+    "scenario_id": "SCN-006",
+    "transcript": "transcripts\\SCN-006_20260623_233101.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-007",
+    "call_id": "SCN-007_20260623_233352",
+    "scenario_id": "SCN-007",
+    "transcript": "transcripts\\SCN-007_20260623_233352.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-008",
+    "call_id": "SCN-008_20260623_233650",
+    "scenario_id": "SCN-008",
+    "transcript": "transcripts\\SCN-008_20260623_233650.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-009",
+    "call_id": "SCN-009_20260623_234010",
+    "scenario_id": "SCN-009",
+    "transcript": "transcripts\\SCN-009_20260623_234010.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-010",
+    "call_id": "SCN-010_20260623_234315",
+    "scenario_id": "SCN-010",
+    "transcript": "transcripts\\SCN-010_20260623_234315.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-011",
+    "call_id": "SCN-011_20260623_234608",
+    "scenario_id": "SCN-011",
+    "transcript": "transcripts\\SCN-011_20260623_234608.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  },
+  {
+    "id": "BUG-012",
+    "call_id": "SCN-012_20260623_234854",
+    "scenario_id": "SCN-012",
+    "transcript": "transcripts\\SCN-012_20260623_234854.txt",
+    "title": "Agent spoke fewer than 2 turns",
+    "severity": "low",
+    "source": "heuristic",
+    "details": "Agent spoke fewer than 2 turns",
+    "recommendation": ""
+  }
+]

@@ -1,0 +1,6 @@
+Call ID: SCN-007_20260623_233352
+Scenario: Child's Sick Visit (SCN-007)
+Number: +18054398008
+============================================================
+
+[23:35:23] PATIENT: Hello? Hi, I'm calling to schedule an appointment for my son Tommy. He's 6 years old and has a fever of 102 with a sore throat since yesterday. Can you help me get a same-day or next-day appointment for him?

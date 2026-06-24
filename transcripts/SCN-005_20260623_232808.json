@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-005_20260623_232808",
+  "scenario_id": "SCN-005",
+  "scenario_name": "Insurance Coverage Inquiry",
+  "timestamp": "2026-06-23T23:30:24.496555",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello, this is Priya Patel. I recently changed jobs and now have Aetna PPO insurance. I wanted to know if your practice accepts it and if it's considered in-network. Can you assist me with that?",
+      "timestamp": "23:29:40"
+    }
+  ]
+}

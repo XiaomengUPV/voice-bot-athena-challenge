@@ -1,0 +1,6 @@
+Call ID: SCN-010_20260623_234315
+Scenario: Appointment Cancellation (SCN-010)
+Number: +18054398008
+============================================================
+
+[23:44:46] PATIENT: Hi, this is Susan Blake. I need to cancel an appointment I made last week, but I'm not sure about the exact date or time. Can you help me with that, please?

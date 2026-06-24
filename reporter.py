@@ -51,7 +51,7 @@ class BugReporter:
 
         for json_path in json_files:
             try:
-                data = json.loads(json_path.read_text())
+                data = json.loads(json_path.read_text(encoding="utf-8"))
                 bugs = self._gpt_analyze(data)
                 self.bugs.extend(bugs)
             except Exception as e:
@@ -221,11 +221,11 @@ If no issues found, return an empty array: []"""
             lines += ["---", ""]
 
         report_path = Path("reports") / "bug_report.md"
-        report_path.write_text("\n".join(lines))
+        report_path.write_text("\n".join(lines), encoding="utf-8")
         log.info(f"Bug report written: {report_path} ({len(unique_bugs)} issues)")
 
         # Also write JSON for programmatic use
         json_path = Path("reports") / "bugs.json"
-        json_path.write_text(json.dumps(unique_bugs, indent=2))
+        json_path.write_text(json.dumps(unique_bugs, indent=2), encoding="utf-8")
 
         return report_path

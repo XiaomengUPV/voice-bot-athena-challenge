@@ -6,3 +6,4 @@ venv/
 voice_bot.log
 debug.log
 .DS_Store
+node_modules

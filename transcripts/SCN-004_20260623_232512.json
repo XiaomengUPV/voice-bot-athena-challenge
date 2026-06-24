@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-004_20260623_232512",
+  "scenario_id": "SCN-004",
+  "scenario_name": "Reschedule Existing Appointment",
+  "timestamp": "2026-06-23T23:27:31.212662",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, this is James Park. I have an appointment next Tuesday at 2pm, but I need to reschedule due to a work conflict. Is there a way to move it to later that week or the following week?",
+      "timestamp": "23:26:43"
+    }
+  ]
+}

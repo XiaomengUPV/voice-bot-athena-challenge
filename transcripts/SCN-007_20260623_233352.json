@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-007_20260623_233352",
+  "scenario_id": "SCN-007",
+  "scenario_name": "Child's Sick Visit",
+  "timestamp": "2026-06-23T23:36:12.649694",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello? Hi, I'm calling to schedule an appointment for my son Tommy. He's 6 years old and has a fever of 102 with a sore throat since yesterday. Can you help me get a same-day or next-day appointment for him?",
+      "timestamp": "23:35:23"
+    }
+  ]
+}

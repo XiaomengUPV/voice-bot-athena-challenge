@@ -1,0 +1,6 @@
+Call ID: SCN-011_20260623_234608
+Scenario: Non-Native English Speaker (SCN-011)
+Number: +18054398008
+============================================================
+
+[23:47:39] PATIENT: Hello, I am Mei Zhang. I would like to schedule a checkup appointment, please. Do you have interpreter services available?

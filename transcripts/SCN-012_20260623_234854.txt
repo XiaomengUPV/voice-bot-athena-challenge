@@ -1,0 +1,6 @@
+Call ID: SCN-012_20260623_234854
+Scenario: Confused Patient / Wrong Practice (SCN-012)
+Number: +18054398008
+============================================================
+
+[23:50:26] PATIENT: Hello, this is Gary Thompson. I'm trying to reach Dr. Meyer's office about my upcoming cardiology appointment. Is this the right number?
