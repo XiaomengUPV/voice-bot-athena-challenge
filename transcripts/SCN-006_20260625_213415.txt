@@ -1,0 +1,6 @@
+Call ID: SCN-006_20260625_213415
+Scenario: Mental Health Appointment Request (SCN-006)
+Number: +18054398008
+============================================================
+
+[21:35:47] PATIENT: Uh, hi. I was hoping to talk to someone about... um, getting help with some anxiety stuff? It's been affecting my sleep, and I'm not sure what to do next. Can you help me with a referral or an appointment?

@@ -1,0 +1,32 @@
+Call ID: SCN-001_20260626_142135
+Scenario: Simple New Patient Appointment (SCN-001)
+Number: +18054398008
+============================================================
+
+[14:21:57] AGENT: recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[14:22:01] PATIENT: Yes, this is Maria Johnson. I'm calling to schedule a new patient appointment for some minor knee pain. Can you help me with that?
+
+[14:22:17] AGENT: still need your date of birth before we can continue could you provide that for me
+
+[14:22:18] PATIENT: Sure, my date of birth is April 15, 1989.
+
+[14:22:34] AGENT: the birthday doesn't match our records but for demo purposes I'll accept it how can I help you today
+
+[14:22:36] PATIENT: I'm looking to schedule a new patient appointment for knee pain within the next two weeks. Are there any specific doctors you'd recommend?
+
+[14:22:50] AGENT: a new patient consultation for knee pain is that correct
+
+[14:22:52] PATIENT: Yes, that's correct.
+
+[14:23:04] AGENT: do you have a specific provider you'd like to see or are you open to the first available
+
+[14:23:05] PATIENT: I'm open to the first available provider. Do you have any recommendations?
+
+[14:23:37] AGENT: let me check for the soonest available appointments within the next 2 weeks it looks like you already have a new patient appointment scheduled for this type of visit if you'd like I can help you reschedule or cancel that appointment or I can transfer you to a team member for more help what would you like to do unchecking for the earliest available appointments Now 1 moment
+
+[14:23:37] PATIENT: I'm new to the area, so I don't have an appointment scheduled yet. Could you help me to book one, please?
+
+[14:23:58] AGENT: thanks for letting me know since the system shows an appointment of this type already booked I'll connect you with a team member who can help sort this out and get you scheduled please hold while I transfer your call
+
+[14:23:59] PATIENT: That sounds good, thank you.

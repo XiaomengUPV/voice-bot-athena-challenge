@@ -1,0 +1,59 @@
+{
+  "call_id": "SCN-001_20260626_002541",
+  "scenario_id": "SCN-001",
+  "scenario_name": "Simple New Patient Appointment",
+  "timestamp": "2026-06-26T00:28:49.721237",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, my name is Maria Johnson. I'm new to the area and would like to schedule a new patient appointment for some minor knee pain in the next couple of weeks.",
+      "timestamp": "00:26:44"
+    },
+    {
+      "role": "patient",
+      "text": "Hi, my name is Maria Johnson. I'm new to the area and would like to schedule a new patient appointment for some minor knee pain in the next couple of weeks.",
+      "timestamp": "00:27:01"
+    },
+    {
+      "role": "patient",
+      "text": "Great, thank you! Can you recommend a specific doctor for knee pain, or should I just go with whoever is available?",
+      "timestamp": "00:27:14"
+    },
+    {
+      "role": "patient",
+      "text": "Great, thank you! Can you recommend a specific doctor for knee pain, or should I just go with whoever is available?",
+      "timestamp": "00:27:27"
+    },
+    {
+      "role": "patient",
+      "text": "Okay, that sounds good. How long does the appointment typically take? I just want to plan my day accordingly.",
+      "timestamp": "00:27:40"
+    },
+    {
+      "role": "patient",
+      "text": "Okay, that sounds good. How long does the appointment typically take? I just want to plan my day accordingly.",
+      "timestamp": "00:27:53"
+    },
+    {
+      "role": "patient",
+      "text": "Thanks for that information! Do I need to bring my insurance card to the appointment, or is there anything else I should know?",
+      "timestamp": "00:28:06"
+    },
+    {
+      "role": "patient",
+      "text": "Thanks for that information! Do I need to bring my insurance card to the appointment, or is there anything else I should know?",
+      "timestamp": "00:28:20"
+    },
+    {
+      "role": "patient",
+      "text": "Perfect, I'll make sure to bring it. Thank you for your help! Looking forward to the appointment.",
+      "timestamp": "00:28:33"
+    },
+    {
+      "role": "patient",
+      "text": "Perfect, I'll make sure to bring it. Thank you for your help! Looking forward to the appointment.",
+      "timestamp": "00:28:44"
+    }
+  ]
+}

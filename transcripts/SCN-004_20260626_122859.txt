@@ -1,0 +1,32 @@
+Call ID: SCN-004_20260626_122859
+Scenario: Reschedule Existing Appointment (SCN-004)
+Number: +18054398008
+============================================================
+
+[12:29:22] AGENT: for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[12:29:23] PATIENT: No, this is James Park. I'm calling to reschedule my appointment that's currently set for next Tuesday at 2pm. Could you help me with that, please?
+
+[12:29:42] AGENT: please provide the full name and date of birth of the patient whose appointment you'd like to reschedule
+
+[12:29:43] PATIENT: Sure, it's James Park and my date of birth is March 15, 1982.
+
+[12:30:06] AGENT: just to confirm I have your name is James Park and your date of birth as March 15th 1982 is that correct if so could you please spell your first and last name for me
+
+[12:30:07] PATIENT: Yes, that's correct. My first name is spelled J-A-M-E-S and my last name is P-A-R-K.
+
+[12:30:35] AGENT: would you like me to look up your record using the phone number you have on file with us if so please provide that number if you're not sure I can confirm your name and date of birth again let me know what you prefer
+
+[12:30:36] PATIENT: You can look it up using my phone number. It's 555-123-4567.
+
+[12:31:03] AGENT: I had your phone number is 5551234567 and your date of birth as March 15th 1982 is that correct
+
+[12:31:03] PATIENT: Yes, that's correct. Could you please help me reschedule my appointment?
+
+[12:31:25] AGENT: please confirm are you calling to reschedule an appointment for yourself James park or for someone else if it's for someone else I'll need their full name and date of birth
+
+[12:31:26] PATIENT: I'm calling to reschedule my own appointment, James Park.
+
+[12:32:01] AGENT: I'm unable to verify your information right now so I can't reschedule the appointment at this moment I'll connect you to our patient support team for further help please stay on the line  connecting you to a representative please wait  hello you've reached the pretty good AI test line goodbye
+
+[12:32:02] PATIENT: Hello? Oh, it seems the call ended. I guess I'll try calling back later.

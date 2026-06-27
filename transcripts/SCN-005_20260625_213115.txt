@@ -1,0 +1,6 @@
+Call ID: SCN-005_20260625_213115
+Scenario: Insurance Coverage Inquiry (SCN-005)
+Number: +18054398008
+============================================================
+
+[21:32:48] PATIENT: Hello, this is Priya Patel. I recently changed jobs and have Aetna PPO insurance. I want to confirm if your practice accepts it. Could you also tell me if you're in-network or out-of-network for this plan?

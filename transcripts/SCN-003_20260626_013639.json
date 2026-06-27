@@ -1,0 +1,84 @@
+{
+  "call_id": "SCN-003_20260626_013639",
+  "scenario_id": "SCN-003",
+  "scenario_name": "Prescription Refill Request",
+  "timestamp": "2026-06-26T01:40:43.010542",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello, this is Dorothy Kim calling. I'm an established patient, and I'm running low on my lisinopril medication. Could you help me with a refill, please?",
+      "timestamp": "01:36:48"
+    },
+    {
+      "role": "agent",
+      "text": "can you please provide your date of birth",
+      "timestamp": "01:37:08"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my date of birth is March 15, 1955.",
+      "timestamp": "01:37:09"
+    },
+    {
+      "role": "agent",
+      "text": "which medication do you need refilled today",
+      "timestamp": "01:37:23"
+    },
+    {
+      "role": "patient",
+      "text": "I need a refill for lisinopril, 10mg.",
+      "timestamp": "01:37:24"
+    },
+    {
+      "role": "agent",
+      "text": "how many days of licr do you have left if you are already out just let me know",
+      "timestamp": "01:37:39"
+    },
+    {
+      "role": "patient",
+      "text": "I have about two days' worth left.",
+      "timestamp": "01:37:39"
+    },
+    {
+      "role": "agent",
+      "text": "I have your number as 2086756845 is that correct for a call back",
+      "timestamp": "01:37:54"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's the correct number.",
+      "timestamp": "01:37:55"
+    },
+    {
+      "role": "agent",
+      "text": "is there anything else you'd like the staff to know about your refill request for example any symptoms or urgency",
+      "timestamp": "01:38:09"
+    },
+    {
+      "role": "patient",
+      "text": "No symptoms, but I'm a bit concerned about running out. Is there a risk if I do before the refill is ready?",
+      "timestamp": "01:38:10"
+    },
+    {
+      "role": "agent",
+      "text": "could you please tell me the name of the pharmacy you want to use for your medication if you know the address City or any details like cross streets or nearby stores that would help too if you'd have their phone or fax number please share that as well",
+      "timestamp": "01:38:31"
+    },
+    {
+      "role": "patient",
+      "text": "The pharmacy is CVS on Main Street. I don't have their phone or fax number, but it's the one in the center of town.",
+      "timestamp": "01:38:32"
+    },
+    {
+      "role": "agent",
+      "text": "could you tell me the city and state where the CVS Pharmacy on Main Street is located  I will make sure your medication goes to the right place",
+      "timestamp": "01:38:53"
+    },
+    {
+      "role": "patient",
+      "text": "It's in Boise, Idaho.",
+      "timestamp": "01:38:54"
+    }
+  ]
+}

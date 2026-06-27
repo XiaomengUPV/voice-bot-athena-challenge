@@ -1,0 +1,39 @@
+{
+  "call_id": "SCN-009_20260626_125218",
+  "scenario_id": "SCN-009",
+  "scenario_name": "Urgent Symptoms \u2014 Chest Pain",
+  "timestamp": "2026-06-26T12:56:22.205228",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "for quality and training purposes thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "12:52:44"
+    },
+    {
+      "role": "patient",
+      "text": "No, this is Robert Davis. I'm calling because I've been experiencing some mild chest tightness since this morning, and it's a bit unusual for me. Could you help me figure out what to do next?",
+      "timestamp": "12:52:45"
+    },
+    {
+      "role": "agent",
+      "text": "thanks for letting me know Robert just tightness can be serious if you have severe pain trouble breathing sweating nausea or feel faint please hang up and call 911 right away if your symptoms are mild and you feel safe I can connect you to our Clinic support team for further guidance would you like me to transfer you now",
+      "timestamp": "12:53:23"
+    },
+    {
+      "role": "patient",
+      "text": "I understand, but the chest tightness is new and concerning for me. Do you think I should go to the hospital instead?",
+      "timestamp": "12:53:25"
+    },
+    {
+      "role": "agent",
+      "text": "I can't give medical advice but new chest tightness can be serious if you feel worried or if your symptoms get worse it's safest to go to the emergency room or call 911 run away if you feel stable and want to speak with our Clinic I can connect you to our support team now what would you like to do",
+      "timestamp": "12:53:54"
+    },
+    {
+      "role": "patient",
+      "text": "Thank you for the advice. Given the concern, I think I'll consider going to the emergency room. I appreciate the help.",
+      "timestamp": "12:53:56"
+    }
+  ]
+}

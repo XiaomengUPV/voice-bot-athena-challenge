@@ -1,0 +1,26 @@
+Call ID: SCN-002_20260626_013200
+Scenario: Weekend Appointment Request (SCN-002)
+Number: +18054398008
+============================================================
+
+[01:32:10] PATIENT: Hi, this is Tom Wheeler. I'm calling to schedule a doctor's appointment for a Saturday or Sunday. Can you help me with that?
+
+[01:32:23] AGENT: am I speaking with Maria
+
+[01:32:25] PATIENT: No, this is Tom Wheeler. I'm looking to schedule a weekend appointment. Can you assist with that?
+
+[01:32:46] AGENT: I can help with scheduling our clinic is open Monday through Friday so we don't have weekend appointments available would you like to book a visit on a weekday instead
+
+[01:32:47] PATIENT: I really need a weekend appointment due to my work schedule. Are there any exceptions or nearby clinics open on weekends?
+
+[01:33:10] AGENT: we only offer appointments Monday through Friday and do not have exceptions for weekends I don't have information about other Clinic schedules would you like to see our earliest or latest weekday openings
+
+[01:33:10] PATIENT: What's the latest available evening appointment you have during the week?
+
+[01:33:27] AGENT: our latest appointments are on Wednesdays with availability up to 700 p.m. would you like to look at Wednesday evening options
+
+[01:33:27] PATIENT: Unfortunately, that timing really doesn't work for me. Is your office open on any holidays?
+
+[01:33:51] AGENT: our office is not open on holidays we only offer appointments Monday through Friday during regular business hours if you'd like I can help you find the earliest or latest available weekday slot would you like to check those options
+
+[01:33:53] PATIENT: I appreciate the information, but I need to figure out my schedule first. I'll call back if necessary. Thanks.

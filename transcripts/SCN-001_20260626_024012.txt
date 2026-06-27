@@ -1,0 +1,26 @@
+Call ID: SCN-001_20260626_024012
+Scenario: Simple New Patient Appointment (SCN-001)
+Number: +18054398008
+============================================================
+
+[02:40:25] PATIENT: Hi, this is Maria Johnson. I'm new in the area and I'd like to schedule an appointment for some minor knee pain within the next two weeks, please.
+
+[02:40:45] AGENT: can you please provide your date of birth
+
+[02:40:46] PATIENT: Sure, my date of birth is June 15, 1989.
+
+[02:41:07] AGENT: thank you just to confirm you'd like to book a general office visit for your minor knee pain within the next 2 weeks is that correct
+
+[02:41:09] PATIENT: Yes, that's correct. Is there a specific doctor you recommend for knee-related issues?
+
+[02:41:23] AGENT: are you hoping to the next available
+
+[02:41:24] PATIENT: Yes, I'd like the next available appointment within the next two weeks, please.
+
+[02:41:52] AGENT: we have openings with Dr zivic new Losi on Wednesday July 1st at 3:00 p.m. or 3:30 p.m. would either of those work for you
+
+[02:41:53] PATIENT: Yes, 3:00 p.m. on July 1st works for me. How long does the appointment typically take?
+
+[02:42:22] AGENT: your appointment with Dr zebu lucoski on Wednesday July 1st at 3 p.m. will last about 30 minutes please bring your photo ID insurance card a list of your current medications and any Imaging discs if you have them
+
+[02:42:23] PATIENT: Thank you for the information. I'll make sure to bring my insurance card and other necessary items.

@@ -1,0 +1,6 @@
+Call ID: SCN-004_20260625_212822
+Scenario: Reschedule Existing Appointment (SCN-004)
+Number: +18054398008
+============================================================
+
+[21:29:53] PATIENT: Hi, this is James Park. I have an appointment next Tuesday at 2pm, but I have a work conflict. Could I reschedule it to later that week or the following week?

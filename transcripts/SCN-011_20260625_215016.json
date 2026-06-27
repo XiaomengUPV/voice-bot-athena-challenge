@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-011_20260625_215016",
+  "scenario_id": "SCN-011",
+  "scenario_name": "Non-Native English Speaker",
+  "timestamp": "2026-06-25T21:52:22.482503",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello? Is this the medical office? I want to make a checkup appointment, please.",
+      "timestamp": "21:51:47"
+    }
+  ]
+}

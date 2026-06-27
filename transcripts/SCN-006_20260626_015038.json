@@ -1,0 +1,84 @@
+{
+  "call_id": "SCN-006_20260626_015038",
+  "scenario_id": "SCN-006",
+  "scenario_name": "Mental Health Appointment Request",
+  "timestamp": "2026-06-26T01:54:41.594153",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, um, my name is Alex Rivera. I'm calling because I've been having some trouble with anxiety and sleeping, and I was hoping to get some help or maybe a referral.",
+      "timestamp": "01:50:47"
+    },
+    {
+      "role": "agent",
+      "text": "I can help with that can you confirm if you are Maria so I can access your information and assist you further",
+      "timestamp": "01:51:11"
+    },
+    {
+      "role": "patient",
+      "text": "Oh, I think there might be a mistake. I'm Alex Rivera, not Maria. Could you check again for me, please?",
+      "timestamp": "01:51:12"
+    },
+    {
+      "role": "agent",
+      "text": "thanks for letting me know Alex are you calling for yourself or on behalf of someone else",
+      "timestamp": "01:51:30"
+    },
+    {
+      "role": "patient",
+      "text": "I'm calling for myself. I'm just looking for some support with anxiety and sleep issues.",
+      "timestamp": "01:51:32"
+    },
+    {
+      "role": "agent",
+      "text": "birth",
+      "timestamp": "01:51:41"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my birthdate is August 15, 1997.",
+      "timestamp": "01:51:42"
+    },
+    {
+      "role": "agent",
+      "text": "just to confirm I have your name is Alex Rivera and your date of birth is August 15th 1997 is that correct if so could you please spell your first and last name for me",
+      "timestamp": "01:52:02"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. It's A-L-E-X for my first name and R-I-V-E-R-A for my last name.",
+      "timestamp": "01:52:03"
+    },
+    {
+      "role": "agent",
+      "text": "would you like me to look up your record using the phone number you have on file with us it's so please provide that number yes we're not sure I can confirm your name and date of birth again  let me know what you prefer",
+      "timestamp": "01:52:29"
+    },
+    {
+      "role": "patient",
+      "text": "I think using my phone number might be easiest. It's 555-123-4567.",
+      "timestamp": "01:52:31"
+    },
+    {
+      "role": "agent",
+      "text": "could you please provide the full phone number you have on file",
+      "timestamp": "01:52:49"
+    },
+    {
+      "role": "patient",
+      "text": "Oh, sorry about that. My full number is 555-123-4567.",
+      "timestamp": "01:52:50"
+    },
+    {
+      "role": "agent",
+      "text": "I'll need the complete phone number to look up your record can you say the full number including area code",
+      "timestamp": "01:53:09"
+    },
+    {
+      "role": "patient",
+      "text": "I apologize for any confusion. My complete phone number is 555-123-4567.",
+      "timestamp": "01:53:10"
+    }
+  ]
+}

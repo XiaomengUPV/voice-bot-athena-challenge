@@ -1,0 +1,6 @@
+Call ID: SCN-012_20260625_215259
+Scenario: Confused Patient / Wrong Practice (SCN-012)
+Number: +18054398008
+============================================================
+
+[21:54:32] PATIENT: Hello? Is this Dr. Anderson's office? I need to talk to someone about my recent heart check-up. I called this number last time, and it worked. Can you help me?

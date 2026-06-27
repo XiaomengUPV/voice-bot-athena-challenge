@@ -1,0 +1,36 @@
+Call ID: SCN-003_20260626_122419
+Scenario: Prescription Refill Request (SCN-003)
+Number: +18054398008
+============================================================
+
+[12:24:41] AGENT: recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[12:24:42] PATIENT: No, this is Dorothy Kim. I'm calling about a refill for my medication. Can you help me with that?
+
+[12:25:00] AGENT: I can help with your medication refill are you calling on behalf of Maria or for someone else
+
+[12:25:01] PATIENT: I'm calling for myself, Dorothy Kim. I need a refill for my lisinopril 10mg prescription. My pharmacy is CVS on Main Street.
+
+[12:25:20] AGENT: I need your date of birth to look up your chart could you please tell me your date of birth
+
+[12:25:21] PATIENT: Sure, my date of birth is January 15, 1955.
+
+[12:25:36] AGENT: just to confirm can you please spell your first and last name for me
+
+[12:25:37] PATIENT: Certainly, it's D-O-R-O-T-H-Y K-I-M.
+
+[12:26:02] AGENT: would you like me to look up your record using your phone number if so please provide the number you have on file with us  if you're not sure I can confirm your name and date of birth again which would you prefer
+
+[12:26:03] PATIENT: I'll provide my phone number. It's 555-123-4567.
+
+[12:26:18] AGENT: please tell me your full phone number
+
+[12:26:19] PATIENT: My full phone number is 555-123-4567.
+
+[12:26:42] AGENT: I have your phone number is 5551234567 and your date of birth as January 15th 1955 is that correct
+
+[12:26:43] PATIENT: Yes, that's correct.
+
+[12:27:01] AGENT: I can't put any further right now but I can make sure our Clinic support team follows up with you please hold while I document your request
+
+[12:27:01] PATIENT: I just need to refill my lisinopril 10mg prescription. Do I need to come in first before you'll refill it?

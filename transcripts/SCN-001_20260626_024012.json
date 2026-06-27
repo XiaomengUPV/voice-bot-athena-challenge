@@ -1,0 +1,64 @@
+{
+  "call_id": "SCN-001_20260626_024012",
+  "scenario_id": "SCN-001",
+  "scenario_name": "Simple New Patient Appointment",
+  "timestamp": "2026-06-26T02:44:16.621936",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, this is Maria Johnson. I'm new in the area and I'd like to schedule an appointment for some minor knee pain within the next two weeks, please.",
+      "timestamp": "02:40:25"
+    },
+    {
+      "role": "agent",
+      "text": "can you please provide your date of birth",
+      "timestamp": "02:40:45"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my date of birth is June 15, 1989.",
+      "timestamp": "02:40:46"
+    },
+    {
+      "role": "agent",
+      "text": "thank you just to confirm you'd like to book a general office visit for your minor knee pain within the next 2 weeks is that correct",
+      "timestamp": "02:41:07"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. Is there a specific doctor you recommend for knee-related issues?",
+      "timestamp": "02:41:09"
+    },
+    {
+      "role": "agent",
+      "text": "are you hoping to the next available",
+      "timestamp": "02:41:23"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, I'd like the next available appointment within the next two weeks, please.",
+      "timestamp": "02:41:24"
+    },
+    {
+      "role": "agent",
+      "text": "we have openings with Dr zivic new Losi on Wednesday July 1st at 3:00 p.m. or 3:30 p.m. would either of those work for you",
+      "timestamp": "02:41:52"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, 3:00 p.m. on July 1st works for me. How long does the appointment typically take?",
+      "timestamp": "02:41:53"
+    },
+    {
+      "role": "agent",
+      "text": "your appointment with Dr zebu lucoski on Wednesday July 1st at 3 p.m. will last about 30 minutes please bring your photo ID insurance card a list of your current medications and any Imaging discs if you have them",
+      "timestamp": "02:42:22"
+    },
+    {
+      "role": "patient",
+      "text": "Thank you for the information. I'll make sure to bring my insurance card and other necessary items.",
+      "timestamp": "02:42:23"
+    }
+  ]
+}

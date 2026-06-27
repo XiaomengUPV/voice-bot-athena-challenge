@@ -1,0 +1,36 @@
+Call ID: SCN-006_20260626_123819
+Scenario: Mental Health Appointment Request (SCN-006)
+Number: +18054398008
+============================================================
+
+[12:38:41] AGENT: for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[12:38:42] PATIENT: No, I'm Alex Rivera. I'm calling because I've been feeling a bit anxious and having trouble sleeping. I was wondering if I could get a referral or appointment with someone who could help with that.
+
+[12:39:04] AGENT: I need the patient's full name and date of birth to continue could you please provide both
+
+[12:39:06] PATIENT: Sure, my full name is Alex Rivera, and my date of birth is April 12, 1997.
+
+[12:39:31] AGENT: just to confirm I have your name is Alex Rivera and your date of birth is April 12th 1997 is that correct if so please spell your first and last name for me
+
+[12:39:32] PATIENT: Yes, that's correct. My first name is spelled A-L-E-X, and my last name is R-I-V-E-R-A.
+
+[12:40:02] AGENT: would you like me to look up your record using your phone number instead if so please provide the phone number you have on file with us if you are not sure let me know and we can confirm your name and date of birth again
+
+[12:40:05] PATIENT: No, that's okay. Let's stick with my name and date of birth. Can you tell me if you have any mental health professionals on staff or if I can get a referral?
+
+[12:40:19] AGENT: just to make sure I have it right
+
+[12:40:20] PATIENT: Yes, that's right. Can you help with getting an appointment or a referral for mental health support?
+
+[12:40:32] AGENT: could you please spell them out for me
+
+[12:40:32] PATIENT: I already spelled out my name earlier. Can we move on to discussing an appointment or referral for mental health support?
+
+[12:40:53] AGENT: thanks for letting me know Alex how can I help you today
+
+[12:40:54] PATIENT: I'm experiencing anxiety and having trouble sleeping. I need to know if I can get an appointment or a referral to someone who can help with mental health.
+
+[12:41:12] AGENT: please provide your date of birth
+
+[12:41:13] PATIENT: I already gave my date of birth earlier. It's April 12, 1997. Can we discuss getting an appointment for mental health support?

@@ -1,0 +1,34 @@
+Call ID: SCN-006_20260626_015038
+Scenario: Mental Health Appointment Request (SCN-006)
+Number: +18054398008
+============================================================
+
+[01:50:47] PATIENT: Hi, um, my name is Alex Rivera. I'm calling because I've been having some trouble with anxiety and sleeping, and I was hoping to get some help or maybe a referral.
+
+[01:51:11] AGENT: I can help with that can you confirm if you are Maria so I can access your information and assist you further
+
+[01:51:12] PATIENT: Oh, I think there might be a mistake. I'm Alex Rivera, not Maria. Could you check again for me, please?
+
+[01:51:30] AGENT: thanks for letting me know Alex are you calling for yourself or on behalf of someone else
+
+[01:51:32] PATIENT: I'm calling for myself. I'm just looking for some support with anxiety and sleep issues.
+
+[01:51:41] AGENT: birth
+
+[01:51:42] PATIENT: Sure, my birthdate is August 15, 1997.
+
+[01:52:02] AGENT: just to confirm I have your name is Alex Rivera and your date of birth is August 15th 1997 is that correct if so could you please spell your first and last name for me
+
+[01:52:03] PATIENT: Yes, that's correct. It's A-L-E-X for my first name and R-I-V-E-R-A for my last name.
+
+[01:52:29] AGENT: would you like me to look up your record using the phone number you have on file with us it's so please provide that number yes we're not sure I can confirm your name and date of birth again  let me know what you prefer
+
+[01:52:31] PATIENT: I think using my phone number might be easiest. It's 555-123-4567.
+
+[01:52:49] AGENT: could you please provide the full phone number you have on file
+
+[01:52:50] PATIENT: Oh, sorry about that. My full number is 555-123-4567.
+
+[01:53:09] AGENT: I'll need the complete phone number to look up your record can you say the full number including area code
+
+[01:53:10] PATIENT: I apologize for any confusion. My complete phone number is 555-123-4567.

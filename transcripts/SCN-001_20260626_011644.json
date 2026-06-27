@@ -1,0 +1,84 @@
+{
+  "call_id": "SCN-001_20260626_011644",
+  "scenario_id": "SCN-001",
+  "scenario_name": "Simple New Patient Appointment",
+  "timestamp": "2026-06-26T01:20:48.107415",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, my name is Maria Johnson. I'm new to the area, and I'm calling to schedule a new patient appointment for some minor knee pain. Could you help me with that?",
+      "timestamp": "01:16:55"
+    },
+    {
+      "role": "agent",
+      "text": "can help you with that would you like to create a demo patient profile I just need your first and last name to get started",
+      "timestamp": "01:17:18"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my name is Maria Johnson.",
+      "timestamp": "01:17:19"
+    },
+    {
+      "role": "agent",
+      "text": "your patient profile has been created in your date of birth is listed as July 4th 2000 for demo purposes how may I help you today",
+      "timestamp": "01:17:43"
+    },
+    {
+      "role": "patient",
+      "text": "Thank you. I'd like to schedule an appointment for my knee pain within the next two weeks. Could you let me know what availability you have?",
+      "timestamp": "01:17:44"
+    },
+    {
+      "role": "agent",
+      "text": "since you are a new patient and want to be seen for knee pain I'll set this up as a new patient consultation does that sound right",
+      "timestamp": "01:18:03"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that sounds right.",
+      "timestamp": "01:18:03"
+    },
+    {
+      "role": "agent",
+      "text": "do you have a specific provider you'd like to see or are you open to the first available",
+      "timestamp": "01:18:15"
+    },
+    {
+      "role": "patient",
+      "text": "I'm open to the first available, but if there's a specific doctor you'd recommend for knee issues, I'd love to hear about them.",
+      "timestamp": "01:18:16"
+    },
+    {
+      "role": "agent",
+      "text": "there are no openings in the next week would you like me to check for appointments if they further out or do you have a specific time frame in mind",
+      "timestamp": "01:18:37"
+    },
+    {
+      "role": "patient",
+      "text": "I'd prefer an appointment within the next two weeks, if possible. Could you check for availability in that time frame?",
+      "timestamp": "01:18:39"
+    },
+    {
+      "role": "agent",
+      "text": "there are still no openings in the next week would you like me to check the second week out or would you prefer to have someone from the clinic follow up with you directly",
+      "timestamp": "01:19:01"
+    },
+    {
+      "role": "patient",
+      "text": "Please check the second week out for availability. Thank you!",
+      "timestamp": "01:19:01"
+    },
+    {
+      "role": "agent",
+      "text": "I found several openings  here are some openings on Tuesday July 7th at Pivot Point Orthopedics you can see Abercrombie at 9:45 a.m. or 10:30 a.m. or Duty house or at 10:38 would you like to book 1 of these times",
+      "timestamp": "01:19:26"
+    },
+    {
+      "role": "patient",
+      "text": "I would like to book the 9:45 a.m. appointment with Dr. Abercrombie, please.",
+      "timestamp": "01:19:27"
+    }
+  ]
+}

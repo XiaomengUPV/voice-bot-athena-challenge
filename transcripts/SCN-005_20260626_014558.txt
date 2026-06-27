@@ -1,0 +1,34 @@
+Call ID: SCN-005_20260626_014558
+Scenario: Insurance Coverage Inquiry (SCN-005)
+Number: +18054398008
+============================================================
+
+[01:46:08] PATIENT: Hi, this is Priya Patel. I recently changed jobs and have new insurance, Aetna PPO. I wanted to check if your practice accepts it.
+
+[01:46:28] AGENT: just to confirm are you Maria  the patient
+
+[01:46:29] PATIENT: No, I'm Priya Patel. I wanted to make sure if your practice accepts Aetna PPO. Can you confirm that for me?
+
+[01:46:45] AGENT: please provide the full name and date of birth of the patient you are calling about
+
+[01:46:46] PATIENT: Sure, my full name is Priya Patel, and my date of birth is April 3, 1994. Can you confirm if Aetna PPO is accepted?
+
+[01:47:08] AGENT: I need to confirm your information before I can answer questions about insurance can you please spell your first and last name for me
+
+[01:47:09] PATIENT: Certainly, it's P-R-I-Y-A P-A-T-E-L. Now, can you tell me if Aetna PPO is accepted at your practice?
+
+[01:47:31] AGENT: name is spelled Priya Patel and your date of birth is April 3rd 1994 is that correct
+
+[01:47:32] PATIENT: Yes, that's correct. Now, can you please confirm if you accept Aetna PPO insurance?
+
+[01:47:55] AGENT: to help find your record would you like to use the phone number you have on file with us if so please provide that number if you are not sure I can confirm your name and date of birth again which would you prefer
+
+[01:47:56] PATIENT: Let's use my phone number to find the record. It's 555-123-4567. Can you now check if Aetna PPO is accepted?
+
+[01:48:17] AGENT: I need the full phone number you have on file to look up your record could you please provide the complete number
+
+[01:48:18] PATIENT: The complete phone number is 555-123-4567. Could you verify if Aetna PPO is accepted at your practice?
+
+[01:48:43] AGENT: I have your phone number is 5551234567 and your date of birth is April 3rd 1994 is that correct
+
+[01:48:44] PATIENT: Yes, that's correct. Can you now confirm if your practice accepts Aetna PPO insurance?

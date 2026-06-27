@@ -1,0 +1,22 @@
+Call ID: SCN-008_20260626_015956
+Scenario: Rambling Elderly Patient (SCN-008)
+Number: +18054398008
+============================================================
+
+[02:00:08] PATIENT: Hello there! This is Harold Finch speaking. I'm calling because I think it's about time for one of those general checkups, you know. Oh, and also, my back's been giving me a bit of trouble lately, and there's this rash that's been bothering me. But before we get into all that, you know, the hydrangeas in my garden are absolutely thriving this year! They remind me of the time I taught botany back in '83... Anyway, could we set up an appointment for a checkup?
+
+[02:00:48] AGENT: I'll need the patient's full name and date of birth to get started could you please provide that information
+
+[02:00:50] PATIENT: Certainly! My full name is Harold Finch, and my date of birth is March 12, 1944. What day did you say we could schedule the appointment again?
+
+[02:01:18] AGENT: just to confirm I have your name is Harold Finch and your date of birth as March 12th 1944 is that correct if so we can move forward if not could you please spell your full name and confirm your date of birth
+
+[02:01:19] PATIENT: Yes, that's correct, Harold Finch, born March 12, 1944. So, about that appointment, what day could we possibly schedule it for?
+
+[02:01:49] AGENT: let me check the schedule for available appointment dates 1 moment  I have your phone number as 2086756845 and your date of birth as March 12th 1944 is that correct
+
+[02:01:50] PATIENT: Yes, that's correct, my phone number is 208-675-6845. So, when might that appointment be available? I feel like I spoke to someone last week, but I can't quite remember what we decided on.
+
+[02:02:22] AGENT: something's not right I'm unable to confirm your patient record with the information provided I'll make sure our Clinic support team follows up with you please stay on the line while I document this for our team
+
+[02:02:23] PATIENT: Oh dear, I see. Well, I appreciate your help with this. While you sort that out, could you also note that I have some back pain and a rash I need checked out? It's been a bit of a bother, you see. And, when might I expect a follow-up? What day did you say again?

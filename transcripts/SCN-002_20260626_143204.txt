@@ -1,0 +1,36 @@
+Call ID: SCN-002_20260626_143204
+Scenario: Weekend Appointment Request (SCN-002)
+Number: +18054398008
+============================================================
+
+[14:32:26] AGENT: recorded for quality and training purposes  thanks for calling to the point Orthopedics part of pretty good AI am I speaking with Maria
+
+[14:32:28] PATIENT: No, this is Tom Wheeler. I'm calling to schedule an appointment, specifically for a Saturday or Sunday. Can you help with that?
+
+[14:32:48] AGENT: I can help you schedule an appointment first are you calling to book this appointment for yourself or for someone else
+
+[14:32:49] PATIENT: I'm booking this appointment for myself. Can you check for availability on Saturday at 10am?
+
+[14:33:10] AGENT: please tell me your date of birth
+
+[14:33:11] PATIENT: Sure, it's March 14, 1971. Now, about that Saturday at 10am slot?
+
+[14:33:28] AGENT: just to confirm can you please spell your first and last name for me
+
+[14:33:29] PATIENT: Certainly, it's Tom Wheeler. T-O-M W-H-E-E-L-E-R. Now, do you have a Saturday 10am appointment available?
+
+[14:33:56] AGENT: I can't proceed further right now I can make sure our Clinic support team follows up with you  would you like me to connect you to our patient support team
+
+[14:33:58] PATIENT: I need to know if there's a Saturday appointment available. Can you tell me the latest available evening appointment instead?
+
+[14:34:19] AGENT: our clinic is open Monday through Friday and does not offer Saturday or Sunday appointments would you like to hear about the latest available evening appointment during the week
+
+[14:34:20] PATIENT: Yes, please tell me the latest available evening appointment during the week. Also, is the office open on holidays?
+
+[14:34:42] AGENT: I have your name is Tom wheeler please confirm your date of birth so I can check the latest available evening appointment for you
+
+[14:34:43] PATIENT: My date of birth is March 14, 1971. Please let me know the latest evening appointment and whether the office is open on holidays.
+
+[14:35:10] AGENT: thanks Tom I can't access your records right now so I'll have our Clinic support team follow up with you about the latest evening appointment and holiday hours would you like to be connected to our patient support team now
+
+[14:35:11] PATIENT: Alright, please have them follow up with me. That'll be fine. Thank you.

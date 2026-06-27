@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-003_20260625_212525",
+  "scenario_id": "SCN-003",
+  "scenario_name": "Prescription Refill Request",
+  "timestamp": "2026-06-25T21:27:45.341516",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello, this is Dorothy Kim. I'm calling because I'm running low on my blood pressure medication, lisinopril 10mg. I usually get it filled at the CVS on Main Street. Could you help me with a refill, please?",
+      "timestamp": "21:26:57"
+    }
+  ]
+}

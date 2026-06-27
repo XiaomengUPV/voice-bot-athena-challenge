@@ -1,0 +1,6 @@
+Call ID: SCN-007_20260625_213712
+Scenario: Child's Sick Visit (SCN-007)
+Number: +18054398008
+============================================================
+
+[21:38:44] PATIENT: Hello? I'm Linda Chen, and I'm calling because my 6-year-old son Tommy has a fever of 102 and a sore throat since yesterday. Can I make a same-day or next-day appointment for him? Do you see pediatric patients?

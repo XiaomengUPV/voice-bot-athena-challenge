@@ -1,0 +1,28 @@
+Call ID: SCN-008_20260626_124738
+Scenario: Rambling Elderly Patient (SCN-008)
+Number: +18054398008
+============================================================
+
+[12:48:00] AGENT: recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[12:48:02] PATIENT: Oh, no, this is Harold Finch speaking. I'm calling to schedule an appointment for a general checkup. You know, I was just out in my garden this morning, and it's amazing how the tulips are coming up this year. It's like nature's little miracle, isn't it? But yes, back to the point, I need a checkup, and I've been having some back pain and a rash that's been bothering me. Could you help with that?
+
+[12:48:39] AGENT: could you please provide the full name and date of birth of the patient meeting the appointment
+
+[12:48:41] PATIENT: Sure thing! It's Harold Finch, and my date of birth is February 14, 1944. You know, speaking of February, it's such a lovely month, isn't it? The cold starts to let up, and you can almost feel spring around the corner. Anyway, what days are available for the appointment?
+
+[12:49:16] AGENT: just to confirm I have your name is Harold Finch and your date of birth is February 14th 1944 is that correct
+
+[12:49:18] PATIENT: Yes, that's correct. And I think I spoke to someone last week, but I can't quite remember what was decided. Could you check on that and let me know what days are available for my appointment?
+
+[12:49:54] AGENT: would you like me to look up your record using the phone number you have on file with us  it's so could you please tell me that number if you're not sure I can confirm your name and date of birth again
+
+[12:49:56] PATIENT: Oh, certainly! My phone number should be 555-0123. You know, it's funny how we used to remember all these numbers in our heads back in the day, but now I can barely recall my own! What days did you say were available for the appointment again?
+
+[12:50:27] AGENT: I have your phone number is 5550123 and your date of birth is February 14th 1944 is that correct
+
+[12:50:29] PATIENT: Yes, that's all correct. Could you please let me know what days are available for the appointment? I just want to make sure I can get in for that checkup and talk about my back pain and the rash.
+
+[12:51:03] AGENT: can't proceed further right now but I can make sure our Clinic support team follows up with you please hold while I connect you to our patient support team  connecting you to a representative please wait  hello you've reached the pretty good AI test line goodbye
+
+[12:51:04] PATIENT: Oh dear, it seems we got disconnected. I'll try calling back later to sort out the appointment and discuss these issues. Thank you for your time!

@@ -1,0 +1,6 @@
+Call ID: SCN-003_20260625_212525
+Scenario: Prescription Refill Request (SCN-003)
+Number: +18054398008
+============================================================
+
+[21:26:57] PATIENT: Hello, this is Dorothy Kim. I'm calling because I'm running low on my blood pressure medication, lisinopril 10mg. I usually get it filled at the CVS on Main Street. Could you help me with a refill, please?

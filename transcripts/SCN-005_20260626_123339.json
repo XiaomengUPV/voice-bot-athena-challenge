@@ -1,0 +1,89 @@
+{
+  "call_id": "SCN-005_20260626_123339",
+  "scenario_id": "SCN-005",
+  "scenario_name": "Insurance Coverage Inquiry",
+  "timestamp": "2026-06-26T12:37:42.825387",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "recorded for quality and training purposes but  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "12:34:01"
+    },
+    {
+      "role": "patient",
+      "text": "No, this is Priya Patel. I'm calling to verify if my new insurance, Aetna PPO, is accepted at your practice. Could you confirm that for me, please?",
+      "timestamp": "12:34:02"
+    },
+    {
+      "role": "agent",
+      "text": "can you please provide the full name and date of birth of the patient whose insurance you want to verify",
+      "timestamp": "12:34:22"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, it's Priya Patel, and my date of birth is March 15, 1994. Can you let me know if Aetna PPO is accepted and if it is considered in-network?",
+      "timestamp": "12:34:22"
+    },
+    {
+      "role": "agent",
+      "text": "just to confirm I have your name is Priya Patel and your date of birth as March 15th 1994 is that correct",
+      "timestamp": "12:34:45"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. Can you confirm if Aetna PPO is in-network for your practice?",
+      "timestamp": "12:34:46"
+    },
+    {
+      "role": "agent",
+      "text": "before I can check your insurance details I need to look up your record  would you like to use your phone number on file for this if so please provide the number you have listed with us if you're not sure I can confirm your name and date of birth again which would you prefer",
+      "timestamp": "12:35:12"
+    },
+    {
+      "role": "patient",
+      "text": "I can provide my phone number for verification. It's 555-0147. Please let me know if Aetna PPO is in-network.",
+      "timestamp": "12:35:13"
+    },
+    {
+      "role": "agent",
+      "text": "I can help with insurance questions are you calling on behalf of a patient who is seen at Pivot Point Orthopedics if so may I know the patient's name",
+      "timestamp": "12:35:38"
+    },
+    {
+      "role": "patient",
+      "text": "I'm calling for myself, Priya Patel. I need to verify if Aetna PPO is in-network with your practice. Can you confirm that for me?",
+      "timestamp": "12:35:39"
+    },
+    {
+      "role": "agent",
+      "text": "can you please confirm your date of birth",
+      "timestamp": "12:35:54"
+    },
+    {
+      "role": "patient",
+      "text": "Certainly, my date of birth is March 15, 1994. Please let me know if Aetna PPO is in-network.",
+      "timestamp": "12:35:55"
+    },
+    {
+      "role": "agent",
+      "text": "I have your name is Priya Patel date of birth March 15th 1994 and phone number 2 0 8 - 6 7 5  5 6845  is all that correct",
+      "timestamp": "12:36:19"
+    },
+    {
+      "role": "patient",
+      "text": "No, my phone number is 555-0147. Could you please verify if Aetna PPO is in-network with your practice?",
+      "timestamp": "12:36:20"
+    },
+    {
+      "role": "agent",
+      "text": "I can't proceed further right now then I can make sure our Clinic support team follows up with you about your insurance question please hold while I document your request",
+      "timestamp": "12:36:45"
+    },
+    {
+      "role": "patient",
+      "text": "I would prefer to know now if possible. Could you provide any information about whether Aetna PPO is generally accepted, or if there are out-of-network costs I should be aware of?",
+      "timestamp": "12:36:46"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-007_20260625_213712",
+  "scenario_id": "SCN-007",
+  "scenario_name": "Child's Sick Visit",
+  "timestamp": "2026-06-25T21:39:33.901175",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello? I'm Linda Chen, and I'm calling because my 6-year-old son Tommy has a fever of 102 and a sore throat since yesterday. Can I make a same-day or next-day appointment for him? Do you see pediatric patients?",
+      "timestamp": "21:38:44"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+Call ID: SCN-010_20260626_125659
+Scenario: Appointment Cancellation (SCN-010)
+Number: +18054398008
+============================================================
+
+[12:57:21] AGENT: for quality and training purposes thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[12:57:22] PATIENT: No, this is Susan Blake. I'd like to cancel an appointment I made last week, but I can't remember the exact date and time. Could you help me with that?
+
+[12:57:41] AGENT: please provide the full name and date of birth for the patient whose appointment you'd like to cancel
+
+[12:57:43] PATIENT: Sure, it's Susan Blake, and my date of birth is January 15, 1978.
+
+[12:58:05] AGENT: just to confirm I have your name is Susan Blake and your date of birth as January 15th 1978 is that correct if so could you please spell your first and last name for me
+
+[12:58:06] PATIENT: Yes, that's correct. My first name is spelled S-U-S-A-N, and my last name is B-L-A-K-E.
+
+[12:58:36] AGENT: I have your phone number as 2086756845 and your date of birth as January 15th 1978 is that correct
+
+[12:58:38] PATIENT: Yes, that's correct. Could you please cancel my appointment and let me know about the cancellation policy?
+
+[12:59:05] AGENT: Vivid Point Orthopedics generally asks that you give as much notice as possible if you need to cancel an appointment if you have specific questions about fees or late cancellations I can have the clinic support team follow up with you would you like me to do that
+
+[12:59:06] PATIENT: Yes, please have them follow up with me about any fees for late cancellations. Also, do I need to schedule a new appointment right away, or can I call back later?
+
+[12:59:33] AGENT: connecting you to a representative please wait  hello you've reached the pretty good AI test line goodbye
+
+[12:59:34] PATIENT: Thank you for your help. Goodbye.

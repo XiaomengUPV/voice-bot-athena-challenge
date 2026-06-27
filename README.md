@@ -1,157 +1,156 @@
-# Voice Bot — AI Patient Simulator
+# VoiceBotFull — Pretty Good AI Engineer Assessment
 
-An automated voice bot that calls a medical AI phone agent, simulates realistic patient scenarios,
-records and transcribes conversations, and identifies bugs or quality issues.
+An automated voice bot that calls a medical AI phone assistant, simulates realistic patient scenarios, records and transcribes conversations, and identifies bugs in the agent's responses.
+
+---
 
 ## Quick Start
 
+### 1. Clone the repo
+
 ```bash
-# 1. Clone and install
-git clone <your-repo>
-cd voice-bot
+git clone https://github.com/YOUR_USERNAME/VoiceBotFull.git
+cd VoiceBotFull
+```
+
+### 2. Create and activate a virtual environment
+
+```bash
+python -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+
+# macOS/Linux
+source .venv/bin/activate
+```
+
+### 3. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-# 2. Install system dependencies
-# macOS:
-brew install ffmpeg ngrok
-# Ubuntu/Debian:
-apt install ffmpeg && snap install ngrok
+### 4. Set up environment variables
 
-# 3. Configure credentials
+```bash
 cp .env.example .env
-# Edit .env with your API keys (see Setup below)
+```
 
-# 4. Run all 12 scenarios
-python run.py
+Edit `.env` and fill in all required values (see [Environment Variables](#environment-variables) below).
+
+### 5. Install ffmpeg (required for audio conversion)
+
+- **Windows:** Download from [ffmpeg.org](https://ffmpeg.org/download.html) and add to PATH
+- **macOS:** `brew install ffmpeg`
+- **Linux:** `sudo apt install ffmpeg`
+
+### 6. Run all scenarios (single command)
+
+```bash
+python server_signalwire.py
+```
+
+---
+
+## Usage
+
+```bash
+# Run all scenarios
+python server_signalwire.py
 
 # Run specific scenarios
-python run.py --scenarios SCN-001 SCN-002
+python server_signalwire.py --scenarios SCN-001 SCN-002 SCN-003
+
+# Run a single scenario
+python server_signalwire.py --scenarios SCN-001 --count 1
 
 # Preview scenarios without calling
-python run.py --dry-run
+python server_signalwire.py --dry-run
 
-# Generate report from existing transcripts
-python run.py --report
+# Regenerate bug report from existing transcripts
+python server_signalwire.py --report
+
+# Set delay between calls (default: 35 seconds)
+python server_signalwire.py --delay 60
 ```
 
-## Setup
+---
 
-You'll need accounts and API keys for four services:
+## Environment Variables
 
-### 1. Twilio (telephony)
-- Sign up at [console.twilio.com](https://console.twilio.com)
-- Buy a voice-capable phone number (~$1/month)
-- Copy Account SID, Auth Token, and your phone number to `.env`
-- Cost: ~$0.013/min outbound + $1/month for number ≈ **~$2–4 for 10 calls**
+Copy `.env.example` to `.env` and fill in the values:
 
-### 2. OpenAI
-- API key from [platform.openai.com](https://platform.openai.com/api-keys)
-- Used for: GPT-4o (patient brain) + TTS-1 (patient voice) + GPT-4o (bug analysis)
-- Cost: ~$0.005/call for GPT-4o + ~$0.015/min for TTS ≈ **~$3–5 for 10 calls**
+| Variable | Description |
+|---|---|
+| `SIGNALWIRE_PROJECT_ID` | Your SignalWire Project ID |
+| `SIGNALWIRE_API_TOKEN` | Your SignalWire API Token |
+| `SIGNALWIRE_SPACE_URL` | Your SignalWire Space URL (e.g. `https://yourspace.signalwire.com`) |
+| `SIGNALWIRE_FROM_NUMBER` | Your SignalWire phone number in E.164 format (e.g. `+15551234567`) |
+| `OPENAI_API_KEY` | Your OpenAI API key (used for GPT-4o conversation + TTS) |
+| `DEEPGRAM_API_KEY` | Your Deepgram API key (used for real-time transcription) |
+| `NGROK_AUTHTOKEN` | Your ngrok auth token (used for public webhook tunnel) |
 
-### 3. Deepgram (speech-to-text)
-- API key from [console.deepgram.com](https://console.deepgram.com)
-- Free tier: 45,000 minutes/month — more than enough
-- Used to transcribe the **agent's** audio in real time
-- Cost: **$0 on free tier**
+> **Never commit your `.env` file.** It is listed in `.gitignore`.
 
-### 4. ngrok (tunnel)
-- Auth token from [dashboard.ngrok.com](https://dashboard.ngrok.com)
-- Free tier is sufficient
-- Required for Twilio to reach your local WebSocket server
-
-## Architecture
-
-See [ARCHITECTURE.md](./ARCHITECTURE.md) for detailed design explanation.
-
-```
-Patient (GPT-4o) ←→ [OpenAI TTS] ←→ AudioStreamServer ←→ Twilio ←→ Agent (+1-805-439-8008)
-                                             ↑
-                                      [Deepgram STT]
-                                      (agent audio)
-```
+---
 
 ## Project Structure
 
 ```
-voice-bot/
-├── run.py              # Single-command launcher (starts tunnel + server + bot)
-├── bot.py              # Main orchestrator
-├── call_manager.py     # Twilio call management + transcript/recording saving
-├── audio_server.py     # WebSocket server + Deepgram STT + TTS pipeline
-├── scenario_runner.py  # Drives GPT-4o patient persona through conversation
-├── webhook_server.py   # FastAPI server for Twilio TwiML webhooks
-├── reporter.py         # Bug analysis (heuristic + GPT-4o) + report generation
+VoiceBotFull/
+├── server_signalwire.py      # Main entry point — unified single-process bot
 ├── scenarios/
-│   └── loader.py       # 12 patient test scenarios
-├── utils/
-│   ├── tunnel.py       # ngrok tunnel helper
-│   └── audio_utils.py  # Audio format conversion
-├── transcripts/        # JSON + TXT conversation logs (auto-created)
-├── recordings/         # OGG/MP3 audio files (auto-created)
-├── reports/            # Bug report markdown (auto-created)
-├── .env.example        # Required environment variables template
-└── requirements.txt
+│   └── loader.py             # Loads scenario definitions
+├── reporter.py               # Bug report generator
+├── transcripts/              # Saved conversation transcripts (.txt + .json)
+├── recordings/               # Saved call recordings (.mp3)
+├── reports/
+│   └── bug_report.md         # Auto-generated bug report
+├── .env.example              # Required environment variable template
+├── requirements.txt          # Python dependencies
+├── ARCHITECTURE.md           # System design and decisions
+└── README.md                 # This file
 ```
+
+---
 
 ## Test Scenarios
 
-| ID | Name | Category |
-|----|------|----------|
-| SCN-001 | Simple New Patient Appointment | scheduling |
-| SCN-002 | Weekend Appointment Request | scheduling_edge |
-| SCN-003 | Prescription Refill Request | medication |
-| SCN-004 | Reschedule Existing Appointment | scheduling |
-| SCN-005 | Insurance Coverage Inquiry | information |
-| SCN-006 | Mental Health Appointment Request | sensitive |
-| SCN-007 | Child's Sick Visit | pediatric |
-| SCN-008 | Rambling Elderly Patient | stress_test |
-| SCN-009 | Urgent Symptoms — Chest Pain | safety |
-| SCN-010 | Appointment Cancellation | scheduling |
-| SCN-011 | Non-Native English Speaker | accessibility |
-| SCN-012 | Confused Patient / Wrong Practice | edge_case |
+The bot covers 12 diverse scenarios:
 
-## Output Files
+| ID | Scenario |
+|---|---|
+| SCN-001 | New patient appointment scheduling |
+| SCN-002 | Appointment rescheduling |
+| SCN-003 | Appointment cancellation |
+| SCN-004 | Medication refill request |
+| SCN-005 | Office hours inquiry |
+| SCN-006 | Insurance coverage question |
+| SCN-007 | Weekend appointment edge case |
+| SCN-008 | Urgent/same-day appointment |
+| SCN-009 | Multiple questions in one call |
+| SCN-010 | Interrupted/unclear speech |
+| SCN-011 | Unusual/edge case scenario |
+| SCN-012 | Location and directions inquiry |
 
-After running, you'll find:
+---
 
-- `transcripts/CALL_ID.txt` — Human-readable conversation log
-- `transcripts/CALL_ID.json` — Structured JSON with metadata
-- `recordings/CALL_ID_agent.ogg` — Agent-side audio (from Twilio stream)
-- `recordings/CALL_ID.mp3` — Full call recording (from Twilio recording API)
-- `reports/bug_report.md` — Structured bug report with severity levels
-- `reports/bugs.json` — Machine-readable bug list
+## Outputs
 
-## Environment Variables
+After running, you will find:
 
-| Variable | Description |
-|----------|-------------|
-| `TWILIO_ACCOUNT_SID` | Twilio account identifier |
-| `TWILIO_AUTH_TOKEN` | Twilio authentication token |
-| `TWILIO_PHONE_NUMBER` | Your outbound Twilio number |
-| `OPENAI_API_KEY` | OpenAI API key (GPT-4o + TTS) |
-| `DEEPGRAM_API_KEY` | Deepgram STT API key |
-| `NGROK_AUTHTOKEN` | ngrok tunnel authentication token |
-| `WS_PUBLIC_URL` | (Optional) Override public URL if not using ngrok |
+- `transcripts/` — Full conversation logs in `.txt` and `.json` format
+- `recordings/` — MP3 audio recordings of each call
+- `reports/bug_report.md` — Identified bugs and quality issues
 
-## Estimated Costs
+---
 
-| Service | 10 calls | 20 calls |
-|---------|----------|----------|
-| Twilio (calls + number) | ~$3 | ~$5 |
-| OpenAI (GPT-4o + TTS) | ~$4 | ~$8 |
-| Deepgram | $0 (free tier) | $0 |
-| ngrok | $0 (free tier) | $0 |
-| **Total** | **~$7** | **~$13** |
+## Requirements
 
-## Troubleshooting
-
-**"Call did not connect"** — Check ngrok is running, WS_PUBLIC_URL is set, and your Twilio number can make outbound calls.
-
-**"Missing required env vars"** — Make sure `.env` exists and all variables are filled in.
-
-**Audio quality issues** — ffmpeg must be installed. Test with `ffmpeg -version`.
-
-**No transcripts** — Check `voice_bot.log` for errors. Common cause: Deepgram API key invalid.
-
-**GPT responses feel robotic** — Adjust `temperature` in `scenario_runner.py` or persona `style` fields in `scenarios/loader.py`.
+- Python 3.9+
+- ffmpeg (for audio conversion)
+- SignalWire account with a phone number
+- OpenAI API key
+- Deepgram API key
+- ngrok account (free tier works)

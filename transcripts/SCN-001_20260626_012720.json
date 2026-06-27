@@ -1,0 +1,54 @@
+{
+  "call_id": "SCN-001_20260626_012720",
+  "scenario_id": "SCN-001",
+  "scenario_name": "Simple New Patient Appointment",
+  "timestamp": "2026-06-26T01:31:23.908635",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, my name is Maria Johnson. I'm new to the area and I'm calling to schedule a new patient appointment for some knee pain I'm experiencing. Could I do that within the next two weeks?",
+      "timestamp": "01:27:30"
+    },
+    {
+      "role": "agent",
+      "text": "just to make sure I understand are you looking to schedule an appointment within the next 2 weeks",
+      "timestamp": "01:27:52"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. I'd like to have an appointment within the next two weeks if possible.",
+      "timestamp": "01:27:53"
+    },
+    {
+      "role": "agent",
+      "text": "your date of birth",
+      "timestamp": "01:28:03"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, it's March 5, 1989.",
+      "timestamp": "01:28:06"
+    },
+    {
+      "role": "agent",
+      "text": "thank you can you tell me a bit more about what you are experiencing for example are you having pain and injury or another urgent concern this will help me book the right type of appointment for you",
+      "timestamp": "01:28:27"
+    },
+    {
+      "role": "patient",
+      "text": "I'm experiencing some minor knee pain, but it's not due to an injury or anything urgent. Just some discomfort that I'd like to get checked out.",
+      "timestamp": "01:28:28"
+    },
+    {
+      "role": "agent",
+      "text": "for sharing that to confirm you'd like to schedule a general office visit for your minor knee pain is that correct",
+      "timestamp": "01:28:47"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. A general office visit would be great.",
+      "timestamp": "01:28:47"
+    }
+  ]
+}

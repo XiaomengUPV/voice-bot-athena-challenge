@@ -1,0 +1,79 @@
+{
+  "call_id": "SCN-002_20260626_121939",
+  "scenario_id": "SCN-002",
+  "scenario_name": "Weekend Appointment Request",
+  "timestamp": "2026-06-26T12:23:43.240526",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "for quality and training purposes  thanks for calling Credit Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "12:20:02"
+    },
+    {
+      "role": "patient",
+      "text": "No, this is Tom Wheeler. I'm calling to schedule an appointment for a Saturday or Sunday. Can you help with that?",
+      "timestamp": "12:20:03"
+    },
+    {
+      "role": "agent",
+      "text": "I'll meet the patient's full name and date of birth to get started could you provide that information",
+      "timestamp": "12:20:23"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, it's Tom Wheeler, and my date of birth is June 15, 1971. Can you schedule me for Saturday at 10am?",
+      "timestamp": "12:20:23"
+    },
+    {
+      "role": "agent",
+      "text": "just to confirm I have your name is Tom wheeler and your date of birth as June 15th 1971 is that correct if so could you please spell your first and last name for me",
+      "timestamp": "12:20:51"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. My first name is spelled T-O-M and my last name is W-H-E-E-L-E-R. Can you check if Saturday at 10am is available?",
+      "timestamp": "12:20:51"
+    },
+    {
+      "role": "agent",
+      "text": "would you like to use your phone number to look up your record if so please provide the number you have on file with us if you're not sure I can confirm your name and date of birth again let me know how you'd like to proceed",
+      "timestamp": "12:21:25"
+    },
+    {
+      "role": "patient",
+      "text": "I'll use my phone number. It's 555-123-4567. Now, can you tell me if the 10am slot on Saturday is available?",
+      "timestamp": "12:21:26"
+    },
+    {
+      "role": "agent",
+      "text": "I can help with scheduling but Pivot Point Orthopedics is only open Monday through Friday would you like to book an appointment on 1 of those days instead",
+      "timestamp": "12:21:52"
+    },
+    {
+      "role": "patient",
+      "text": "That's going to be difficult with my schedule. Can you tell me what the latest available evening appointment is during the week?",
+      "timestamp": "12:21:54"
+    },
+    {
+      "role": "agent",
+      "text": "could you please confirm your date of birth for me",
+      "timestamp": "12:22:09"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, it's June 15, 1971. What's the latest evening appointment you have available during the week?",
+      "timestamp": "12:22:10"
+    },
+    {
+      "role": "agent",
+      "text": "I can't proceed further right now but I can make sure our Clinic support team follows up with you would you like me to have someone reach out to help with scheduling",
+      "timestamp": "12:22:34"
+    },
+    {
+      "role": "patient",
+      "text": "If you can't provide evening appointments now, please have someone call me back. Thanks.",
+      "timestamp": "12:22:35"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "call_id": "SCN-011_20260626_130138",
+  "scenario_id": "SCN-011",
+  "scenario_name": "Non-Native English Speaker",
+  "timestamp": "2026-06-26T13:05:41.749733",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "13:02:00"
+    },
+    {
+      "role": "patient",
+      "text": "No, my name is Mei Zhang. I would like to make a checkup appointment, please. Can you help?",
+      "timestamp": "13:02:02"
+    },
+    {
+      "role": "agent",
+      "text": "please provide the patient's date of birth",
+      "timestamp": "13:02:14"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my date of birth is March 3, 1968. Can you tell me if you have interpreter services available?",
+      "timestamp": "13:02:15"
+    },
+    {
+      "role": "agent",
+      "text": "I can help with general clinic information appointments and more how can I assist you today",
+      "timestamp": "13:02:34"
+    },
+    {
+      "role": "patient",
+      "text": "I would like to make a checkup appointment. Also, do you have interpreter services available?",
+      "timestamp": "13:02:35"
+    },
+    {
+      "role": "agent",
+      "text": "I can't book your appointment right now but I'll connect you to our patient support team for help please stay on the line  connecting you to a representative please wait  hello  it's a pretty good AI test line goodbye",
+      "timestamp": "13:03:02"
+    },
+    {
+      "role": "patient",
+      "text": "Hello? I think we got disconnected. Can you help me with making a checkup appointment and tell me about interpreter services?",
+      "timestamp": "13:03:03"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Call ID: SCN-011_20260626_130138
+Scenario: Non-Native English Speaker (SCN-011)
+Number: +18054398008
+============================================================
+
+[13:02:00] AGENT: recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[13:02:02] PATIENT: No, my name is Mei Zhang. I would like to make a checkup appointment, please. Can you help?
+
+[13:02:14] AGENT: please provide the patient's date of birth
+
+[13:02:15] PATIENT: Sure, my date of birth is March 3, 1968. Can you tell me if you have interpreter services available?
+
+[13:02:34] AGENT: I can help with general clinic information appointments and more how can I assist you today
+
+[13:02:35] PATIENT: I would like to make a checkup appointment. Also, do you have interpreter services available?
+
+[13:03:02] AGENT: I can't book your appointment right now but I'll connect you to our patient support team for help please stay on the line  connecting you to a representative please wait  hello  it's a pretty good AI test line goodbye
+
+[13:03:03] PATIENT: Hello? I think we got disconnected. Can you help me with making a checkup appointment and tell me about interpreter services?

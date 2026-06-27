@@ -1,0 +1,54 @@
+{
+  "call_id": "SCN-004_20260626_014119",
+  "scenario_id": "SCN-004",
+  "scenario_name": "Reschedule Existing Appointment",
+  "timestamp": "2026-06-26T01:45:22.487802",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, this is James Park. I have an appointment next Tuesday at 2pm, but I have a work conflict. I'd like to reschedule it to later that week or the following week. Can you help with that?",
+      "timestamp": "01:41:28"
+    },
+    {
+      "role": "agent",
+      "text": "I can help with that are you looking to schedule an appointment for this week or early next week",
+      "timestamp": "01:41:51"
+    },
+    {
+      "role": "patient",
+      "text": "If possible, I'd prefer something later in the same week. Do you have any available slots then?",
+      "timestamp": "01:41:53"
+    },
+    {
+      "role": "agent",
+      "text": "please provide your date of birth",
+      "timestamp": "01:42:04"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, it's March 15, 1982.",
+      "timestamp": "01:42:05"
+    },
+    {
+      "role": "agent",
+      "text": "in what type of appointment would you like to schedule for example is this for a new patient consultation a follow-up a routine office visit or something else",
+      "timestamp": "01:42:30"
+    },
+    {
+      "role": "patient",
+      "text": "It's a routine office visit.",
+      "timestamp": "01:42:31"
+    },
+    {
+      "role": "agent",
+      "text": "just to confirm you'd like to book a general office visit for routine care is that correct",
+      "timestamp": "01:42:43"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct.",
+      "timestamp": "01:42:44"
+    }
+  ]
+}

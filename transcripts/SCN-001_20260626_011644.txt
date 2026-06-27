@@ -1,0 +1,34 @@
+Call ID: SCN-001_20260626_011644
+Scenario: Simple New Patient Appointment (SCN-001)
+Number: +18054398008
+============================================================
+
+[01:16:55] PATIENT: Hi, my name is Maria Johnson. I'm new to the area, and I'm calling to schedule a new patient appointment for some minor knee pain. Could you help me with that?
+
+[01:17:18] AGENT: can help you with that would you like to create a demo patient profile I just need your first and last name to get started
+
+[01:17:19] PATIENT: Sure, my name is Maria Johnson.
+
+[01:17:43] AGENT: your patient profile has been created in your date of birth is listed as July 4th 2000 for demo purposes how may I help you today
+
+[01:17:44] PATIENT: Thank you. I'd like to schedule an appointment for my knee pain within the next two weeks. Could you let me know what availability you have?
+
+[01:18:03] AGENT: since you are a new patient and want to be seen for knee pain I'll set this up as a new patient consultation does that sound right
+
+[01:18:03] PATIENT: Yes, that sounds right.
+
+[01:18:15] AGENT: do you have a specific provider you'd like to see or are you open to the first available
+
+[01:18:16] PATIENT: I'm open to the first available, but if there's a specific doctor you'd recommend for knee issues, I'd love to hear about them.
+
+[01:18:37] AGENT: there are no openings in the next week would you like me to check for appointments if they further out or do you have a specific time frame in mind
+
+[01:18:39] PATIENT: I'd prefer an appointment within the next two weeks, if possible. Could you check for availability in that time frame?
+
+[01:19:01] AGENT: there are still no openings in the next week would you like me to check the second week out or would you prefer to have someone from the clinic follow up with you directly
+
+[01:19:01] PATIENT: Please check the second week out for availability. Thank you!
+
+[01:19:26] AGENT: I found several openings  here are some openings on Tuesday July 7th at Pivot Point Orthopedics you can see Abercrombie at 9:45 a.m. or 10:30 a.m. or Duty house or at 10:38 would you like to book 1 of these times
+
+[01:19:27] PATIENT: I would like to book the 9:45 a.m. appointment with Dr. Abercrombie, please.

@@ -1,0 +1,89 @@
+{
+  "call_id": "SCN-006_20260626_123819",
+  "scenario_id": "SCN-006",
+  "scenario_name": "Mental Health Appointment Request",
+  "timestamp": "2026-06-26T12:42:22.553273",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "12:38:41"
+    },
+    {
+      "role": "patient",
+      "text": "No, I'm Alex Rivera. I'm calling because I've been feeling a bit anxious and having trouble sleeping. I was wondering if I could get a referral or appointment with someone who could help with that.",
+      "timestamp": "12:38:42"
+    },
+    {
+      "role": "agent",
+      "text": "I need the patient's full name and date of birth to continue could you please provide both",
+      "timestamp": "12:39:04"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my full name is Alex Rivera, and my date of birth is April 12, 1997.",
+      "timestamp": "12:39:06"
+    },
+    {
+      "role": "agent",
+      "text": "just to confirm I have your name is Alex Rivera and your date of birth is April 12th 1997 is that correct if so please spell your first and last name for me",
+      "timestamp": "12:39:31"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. My first name is spelled A-L-E-X, and my last name is R-I-V-E-R-A.",
+      "timestamp": "12:39:32"
+    },
+    {
+      "role": "agent",
+      "text": "would you like me to look up your record using your phone number instead if so please provide the phone number you have on file with us if you are not sure let me know and we can confirm your name and date of birth again",
+      "timestamp": "12:40:02"
+    },
+    {
+      "role": "patient",
+      "text": "No, that's okay. Let's stick with my name and date of birth. Can you tell me if you have any mental health professionals on staff or if I can get a referral?",
+      "timestamp": "12:40:05"
+    },
+    {
+      "role": "agent",
+      "text": "just to make sure I have it right",
+      "timestamp": "12:40:19"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's right. Can you help with getting an appointment or a referral for mental health support?",
+      "timestamp": "12:40:20"
+    },
+    {
+      "role": "agent",
+      "text": "could you please spell them out for me",
+      "timestamp": "12:40:32"
+    },
+    {
+      "role": "patient",
+      "text": "I already spelled out my name earlier. Can we move on to discussing an appointment or referral for mental health support?",
+      "timestamp": "12:40:32"
+    },
+    {
+      "role": "agent",
+      "text": "thanks for letting me know Alex how can I help you today",
+      "timestamp": "12:40:53"
+    },
+    {
+      "role": "patient",
+      "text": "I'm experiencing anxiety and having trouble sleeping. I need to know if I can get an appointment or a referral to someone who can help with mental health.",
+      "timestamp": "12:40:54"
+    },
+    {
+      "role": "agent",
+      "text": "please provide your date of birth",
+      "timestamp": "12:41:12"
+    },
+    {
+      "role": "patient",
+      "text": "I already gave my date of birth earlier. It's April 12, 1997. Can we discuss getting an appointment for mental health support?",
+      "timestamp": "12:41:13"
+    }
+  ]
+}

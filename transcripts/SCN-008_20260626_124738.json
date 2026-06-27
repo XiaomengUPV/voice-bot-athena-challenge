@@ -1,0 +1,69 @@
+{
+  "call_id": "SCN-008_20260626_124738",
+  "scenario_id": "SCN-008",
+  "scenario_name": "Rambling Elderly Patient",
+  "timestamp": "2026-06-26T12:51:42.254834",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "12:48:00"
+    },
+    {
+      "role": "patient",
+      "text": "Oh, no, this is Harold Finch speaking. I'm calling to schedule an appointment for a general checkup. You know, I was just out in my garden this morning, and it's amazing how the tulips are coming up this year. It's like nature's little miracle, isn't it? But yes, back to the point, I need a checkup, and I've been having some back pain and a rash that's been bothering me. Could you help with that?",
+      "timestamp": "12:48:02"
+    },
+    {
+      "role": "agent",
+      "text": "could you please provide the full name and date of birth of the patient meeting the appointment",
+      "timestamp": "12:48:39"
+    },
+    {
+      "role": "patient",
+      "text": "Sure thing! It's Harold Finch, and my date of birth is February 14, 1944. You know, speaking of February, it's such a lovely month, isn't it? The cold starts to let up, and you can almost feel spring around the corner. Anyway, what days are available for the appointment?",
+      "timestamp": "12:48:41"
+    },
+    {
+      "role": "agent",
+      "text": "just to confirm I have your name is Harold Finch and your date of birth is February 14th 1944 is that correct",
+      "timestamp": "12:49:16"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. And I think I spoke to someone last week, but I can't quite remember what was decided. Could you check on that and let me know what days are available for my appointment?",
+      "timestamp": "12:49:18"
+    },
+    {
+      "role": "agent",
+      "text": "would you like me to look up your record using the phone number you have on file with us  it's so could you please tell me that number if you're not sure I can confirm your name and date of birth again",
+      "timestamp": "12:49:54"
+    },
+    {
+      "role": "patient",
+      "text": "Oh, certainly! My phone number should be 555-0123. You know, it's funny how we used to remember all these numbers in our heads back in the day, but now I can barely recall my own! What days did you say were available for the appointment again?",
+      "timestamp": "12:49:56"
+    },
+    {
+      "role": "agent",
+      "text": "I have your phone number is 5550123 and your date of birth is February 14th 1944 is that correct",
+      "timestamp": "12:50:27"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's all correct. Could you please let me know what days are available for the appointment? I just want to make sure I can get in for that checkup and talk about my back pain and the rash.",
+      "timestamp": "12:50:29"
+    },
+    {
+      "role": "agent",
+      "text": "can't proceed further right now but I can make sure our Clinic support team follows up with you please hold while I connect you to our patient support team  connecting you to a representative please wait  hello you've reached the pretty good AI test line goodbye",
+      "timestamp": "12:51:03"
+    },
+    {
+      "role": "patient",
+      "text": "Oh dear, it seems we got disconnected. I'll try calling back later to sort out the appointment and discuss these issues. Thank you for your time!",
+      "timestamp": "12:51:04"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "call_id": "SCN-007_20260626_015517",
+  "scenario_id": "SCN-007",
+  "scenario_name": "Child's Sick Visit",
+  "timestamp": "2026-06-26T01:59:20.938606",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hi, this is Linda Chen. I'm calling to schedule an appointment for my 6-year-old son, Tommy. He has a fever of 102 and a sore throat since yesterday, and I'm really worried. Can we get a same-day or next-day appointment, please?",
+      "timestamp": "01:55:27"
+    },
+    {
+      "role": "agent",
+      "text": "can you please provide your date of birth",
+      "timestamp": "01:55:52"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my date of birth is April 5, 1985. But just to clarify, the appointment is for my son Tommy.",
+      "timestamp": "01:55:52"
+    },
+    {
+      "role": "agent",
+      "text": "sounds like you have a fever of 102 and a sore throat since yesterday just to confirm are you looking to book an urgent visit for these symptoms",
+      "timestamp": "01:56:18"
+    },
+    {
+      "role": "patient",
+      "text": "Actually, it's my son Tommy who has the fever and sore throat. He's 6 years old, and I'm hoping to get him seen as soon as possible. Do you see pediatric patients?",
+      "timestamp": "01:56:20"
+    },
+    {
+      "role": "agent",
+      "text": "first visit to the clinic",
+      "timestamp": "01:56:35"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, this would be our first visit to your clinic. Can you help us with an appointment for Tommy?",
+      "timestamp": "01:56:36"
+    },
+    {
+      "role": "agent",
+      "text": "so this would be a new patient visit for Tommy is that correct",
+      "timestamp": "01:56:50"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct. It's a new patient visit for Tommy. Can we schedule it for today or tomorrow?",
+      "timestamp": "01:56:51"
+    },
+    {
+      "role": "agent",
+      "text": "you have a preferred provider for Tommy's visit or would you like to see the first available  there are no open appointments for new patients through next Thursday would you like me to check for any provider or try for a later date",
+      "timestamp": "01:57:13"
+    },
+    {
+      "role": "patient",
+      "text": "We'd like to see the first available provider, please. If there's nothing open until next Thursday, can you recommend what we should do to help Tommy while waiting? Could he have strep throat, and at what temperature should I consider taking him to the ER?",
+      "timestamp": "01:57:14"
+    },
+    {
+      "role": "agent",
+      "text": "boiling check for the first available provider for Tommy if Tommy is having trouble breathing severe pain or can't keep fluids down it's best to take him to the emergency room or call 911 for high fever and sore throat keep him hydrated and monitor his symptoms closely I'll look for the soonest appointment now",
+      "timestamp": "01:57:54"
+    },
+    {
+      "role": "patient",
+      "text": "Thank you for the advice. I'll make sure to keep an eye on his symptoms. Please let me know the soonest appointment available.",
+      "timestamp": "01:57:55"
+    },
+    {
+      "role": "agent",
+      "text": "there are no open appointments through next Thursday even with any provider would you like me to check for later dates or would you prefer a call back from the clinic as soon as a slot opens",
+      "timestamp": "01:58:19"
+    },
+    {
+      "role": "patient",
+      "text": "I would appreciate a call back from the clinic as soon as a slot opens. Thank you for your help.",
+      "timestamp": "01:58:20"
+    }
+  ]
+}

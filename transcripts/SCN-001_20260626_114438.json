@@ -1,0 +1,69 @@
+{
+  "call_id": "SCN-001_20260626_114438",
+  "scenario_id": "SCN-001",
+  "scenario_name": "Simple New Patient Appointment",
+  "timestamp": "2026-06-26T11:48:42.567649",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "did for quality and training purposes but  thanks for calling Pivot Point Orthopedics part of pretty good AI my speaking with Maria",
+      "timestamp": "11:45:01"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, this is Maria Johnson. I'm new to the area, and I'm hoping to schedule a new patient appointment for some knee pain. Could you help me with that?",
+      "timestamp": "11:45:04"
+    },
+    {
+      "role": "agent",
+      "text": "just need your date of birth before we continue could you share that with me",
+      "timestamp": "11:45:20"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my date of birth is March 14, 1989.",
+      "timestamp": "11:45:22"
+    },
+    {
+      "role": "agent",
+      "text": "the birthday doesn't match our records but for demo purposes I'll accept it how can I help you today",
+      "timestamp": "11:45:40"
+    },
+    {
+      "role": "patient",
+      "text": "Thank you. I'm looking to schedule an appointment for knee pain within the next two weeks. Are there any specific doctors you would recommend?",
+      "timestamp": "11:45:42"
+    },
+    {
+      "role": "agent",
+      "text": "for knee pain you can see any of our orthopedic doctors Dr Doogie Howser is great for first time evaluations in quick procedures Dr Adam Bricker also sees new and returning patients for joint and muscle issues would you like to see 1 of them or do you have a preference",
+      "timestamp": "11:46:13"
+    },
+    {
+      "role": "patient",
+      "text": "Dr. Doogie Howser sounds great for a first-time evaluation. Could we schedule an appointment with him within the next two weeks?",
+      "timestamp": "11:46:14"
+    },
+    {
+      "role": "agent",
+      "text": "it looks like you already have a new patient appointment scheduled I can't look another of the same type but I can help you reschedule or cancel your existing appointment if needed would you like to do that or would you prefer to speak with a live support agent",
+      "timestamp": "11:46:48"
+    },
+    {
+      "role": "patient",
+      "text": "I'm not aware of any existing appointment. Could you please double-check that for me, or connect me with a live support agent to sort this out? Thanks!",
+      "timestamp": "11:46:51"
+    },
+    {
+      "role": "agent",
+      "text": "I can help you schedule with Dr doozy Howser however it looks like there may be a question about your appointment status would you like me to connect you to our patient support team or do you want to continue with me",
+      "timestamp": "11:47:22"
+    },
+    {
+      "role": "patient",
+      "text": "Please go ahead and connect me with the patient support team so we can clarify the appointment status. Thanks!",
+      "timestamp": "11:47:23"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Call ID: SCN-011_20260625_215016
+Scenario: Non-Native English Speaker (SCN-011)
+Number: +18054398008
+============================================================
+
+[21:51:47] PATIENT: Hello? Is this the medical office? I want to make a checkup appointment, please.

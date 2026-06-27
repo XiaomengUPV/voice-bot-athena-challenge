@@ -1,0 +1,89 @@
+{
+  "call_id": "SCN-003_20260626_122419",
+  "scenario_id": "SCN-003",
+  "scenario_name": "Prescription Refill Request",
+  "timestamp": "2026-06-26T12:28:23.199977",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "12:24:41"
+    },
+    {
+      "role": "patient",
+      "text": "No, this is Dorothy Kim. I'm calling about a refill for my medication. Can you help me with that?",
+      "timestamp": "12:24:42"
+    },
+    {
+      "role": "agent",
+      "text": "I can help with your medication refill are you calling on behalf of Maria or for someone else",
+      "timestamp": "12:25:00"
+    },
+    {
+      "role": "patient",
+      "text": "I'm calling for myself, Dorothy Kim. I need a refill for my lisinopril 10mg prescription. My pharmacy is CVS on Main Street.",
+      "timestamp": "12:25:01"
+    },
+    {
+      "role": "agent",
+      "text": "I need your date of birth to look up your chart could you please tell me your date of birth",
+      "timestamp": "12:25:20"
+    },
+    {
+      "role": "patient",
+      "text": "Sure, my date of birth is January 15, 1955.",
+      "timestamp": "12:25:21"
+    },
+    {
+      "role": "agent",
+      "text": "just to confirm can you please spell your first and last name for me",
+      "timestamp": "12:25:36"
+    },
+    {
+      "role": "patient",
+      "text": "Certainly, it's D-O-R-O-T-H-Y K-I-M.",
+      "timestamp": "12:25:37"
+    },
+    {
+      "role": "agent",
+      "text": "would you like me to look up your record using your phone number if so please provide the number you have on file with us  if you're not sure I can confirm your name and date of birth again which would you prefer",
+      "timestamp": "12:26:02"
+    },
+    {
+      "role": "patient",
+      "text": "I'll provide my phone number. It's 555-123-4567.",
+      "timestamp": "12:26:03"
+    },
+    {
+      "role": "agent",
+      "text": "please tell me your full phone number",
+      "timestamp": "12:26:18"
+    },
+    {
+      "role": "patient",
+      "text": "My full phone number is 555-123-4567.",
+      "timestamp": "12:26:19"
+    },
+    {
+      "role": "agent",
+      "text": "I have your phone number is 5551234567 and your date of birth as January 15th 1955 is that correct",
+      "timestamp": "12:26:42"
+    },
+    {
+      "role": "patient",
+      "text": "Yes, that's correct.",
+      "timestamp": "12:26:43"
+    },
+    {
+      "role": "agent",
+      "text": "I can't put any further right now but I can make sure our Clinic support team follows up with you please hold while I document your request",
+      "timestamp": "12:27:01"
+    },
+    {
+      "role": "patient",
+      "text": "I just need to refill my lisinopril 10mg prescription. Do I need to come in first before you'll refill it?",
+      "timestamp": "12:27:01"
+    }
+  ]
+}

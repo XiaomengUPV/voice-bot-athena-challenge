@@ -1,0 +1,6 @@
+Call ID: SCN-001_20260625_235809
+Scenario: Simple New Patient Appointment (SCN-001)
+Number: +18054398008
+============================================================
+
+[23:59:42] PATIENT: Hi, this is Maria Johnson calling. I'm new to the area and would like to schedule a new patient appointment for some minor knee pain. Can you help me with that?

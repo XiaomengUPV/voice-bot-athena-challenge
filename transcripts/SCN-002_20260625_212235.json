@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-002_20260625_212235",
+  "scenario_id": "SCN-002",
+  "scenario_name": "Weekend Appointment Request",
+  "timestamp": "2026-06-25T21:24:48.566271",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Hello, this is Tom Wheeler. I'd like to schedule an appointment for a Saturday or Sunday, preferably around 10 AM. Can you help with that?",
+      "timestamp": "21:24:07"
+    }
+  ]
+}

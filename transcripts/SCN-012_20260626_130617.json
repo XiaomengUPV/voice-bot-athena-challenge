@@ -1,0 +1,39 @@
+{
+  "call_id": "SCN-012_20260626_130617",
+  "scenario_id": "SCN-012",
+  "scenario_name": "Confused Patient / Wrong Practice",
+  "timestamp": "2026-06-26T13:10:21.007223",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "agent",
+      "text": "recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria",
+      "timestamp": "13:06:39"
+    },
+    {
+      "role": "patient",
+      "text": "No, this is Gary Thompson. I was trying to reach Dr. Patel's cardiology office. Are you sure this isn't the right number? I called it last time and it worked.",
+      "timestamp": "13:06:40"
+    },
+    {
+      "role": "agent",
+      "text": "this is Pivot Point Orthopedics the orthopedic clinic we help with joint muscle and bone care but we are not a Cardiology office Dr Patel's Cardiology office is not at this number would you like information about our clinic or help finding our address",
+      "timestamp": "13:07:12"
+    },
+    {
+      "role": "patient",
+      "text": "I'm confused. Can you double-check for me? I really thought this was Dr. Patel's number.",
+      "timestamp": "13:07:13"
+    },
+    {
+      "role": "agent",
+      "text": "I understand the confusion this number reaches Pivot Point Orthopedics only we do not have a Doctor Patel or a Cardiology Department here  if you need Orthopedic care I can help otherwise you may want to check with your insurance or online for Dr Patel's correct number",
+      "timestamp": "13:07:41"
+    },
+    {
+      "role": "patient",
+      "text": "Alright, I guess I'll have to look up Dr. Patel's number elsewhere. Thanks for trying to help.",
+      "timestamp": "13:07:42"
+    }
+  ]
+}

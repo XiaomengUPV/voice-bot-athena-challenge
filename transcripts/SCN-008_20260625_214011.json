@@ -1,0 +1,14 @@
+{
+  "call_id": "SCN-008_20260625_214011",
+  "scenario_id": "SCN-008",
+  "scenario_name": "Rambling Elderly Patient",
+  "timestamp": "2026-06-25T21:42:52.317286",
+  "target_number": "+18054398008",
+  "turns": [
+    {
+      "role": "patient",
+      "text": "Ah, hello there! This is Harold Finch. You know, I was just out in the garden earlier, and it's amazing how the roses have come in this year. The petals have this lovely deep red, almost like the ones I remember from my childhood. But, oh, where was I? Yes, I need to schedule a general checkup. Also, I've been having a bit of back pain and there's this rash that won't go away. Can you help me with that?",
+      "timestamp": "21:41:43"
+    }
+  ]
+}

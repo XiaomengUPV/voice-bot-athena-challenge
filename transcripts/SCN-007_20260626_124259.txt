@@ -1,0 +1,24 @@
+Call ID: SCN-007_20260626_124259
+Scenario: Child's Sick Visit (SCN-007)
+Number: +18054398008
+============================================================
+
+[12:43:21] AGENT: recorded for quality and training purposes  thanks for calling Pivot Point Orthopedics part of pretty good AI am I speaking with Maria
+
+[12:43:22] PATIENT: No, this is Linda Chen. I'm calling because my 6-year-old son Tommy has a fever of 102 and a sore throat. Do you see pediatric patients, and can I get a same-day or next-day appointment for him?
+
+[12:43:51] AGENT: can you please provide Tommy's full name and date of birth
+
+[12:43:52] PATIENT: Sure, his full name is Tommy Chen, and his date of birth is January 12, 2017. Can you help us with an appointment?
+
+[12:44:23] AGENT: just to confirm I have Tommy Chen with a date of birth of January 12th 2017 is that correct if so could you please spell out Tommy's first and last name for me
+
+[12:44:24] PATIENT: Yes, that's correct. His first name is spelled T-O-M-M-Y, and his last name is C-H-E-N. Can we schedule that appointment now?
+
+[12:44:57] AGENT: I can't proceed further right now but I can make sure our Clinic support team follows up with you would you like me to connect you to our patient support team
+
+[12:44:58] PATIENT: Yes, please connect me to the patient support team. I'm really worried about Tommy and want to make sure he gets seen as soon as possible. Thank you.
+
+[12:45:15] AGENT: hello you've reached the pretty good AI test line goodbye
+
+[12:45:17] PATIENT: Hello? I still need to schedule an appointment for Tommy. Is there another way to reach the clinic or can you help me with any advice on what to do while waiting?

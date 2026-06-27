@@ -1,0 +1,6 @@
+Call ID: SCN-009_20260625_214329
+Scenario: Urgent Symptoms — Chest Pain (SCN-009)
+Number: +18054398008
+============================================================
+
+[21:46:00] PATIENT: Hello, this is Robert Davis. I'm calling because I've been experiencing some mild chest tightness since this morning. It's not severe, but it's unusual for me, and I'm a bit concerned. What should I do?
